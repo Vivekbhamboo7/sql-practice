@@ -1,5 +1,7 @@
 # SQL Practice
 
+[![verify-queries](https://github.com/Vivekbhamboo7/sql-practice/actions/workflows/verify-queries.yml/badge.svg)](https://github.com/Vivekbhamboo7/sql-practice/actions/workflows/verify-queries.yml)
+
 A personal SQL practice repository I started in **December 2026** to sharpen
 the SQL I use as a data engineer (joins, aggregations, CTEs, window functions)
 and to prepare for data-role interviews. All queries and sample data here are
