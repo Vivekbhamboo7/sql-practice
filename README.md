@@ -31,6 +31,19 @@ run_queries.py      Stdlib-only runner: builds the DB and verifies all 43 querie
 Each query has the question as a comment, the SQL, and a one-line explanation
 of the technique it demonstrates.
 
+## Query index
+
+| File | Topics | Difficulty |
+|---|---|---|
+| `queries/01_basic_filtering.sql` | `WHERE`, `AND`/`OR`, `IN`, `BETWEEN`, `LIKE`, `ORDER BY`, `LIMIT` | Easy |
+| `queries/02_joins.sql` | `INNER`/`LEFT`/self joins, anti-join pattern | Medium |
+| `queries/03_aggregation.sql` | `COUNT`/`SUM`/`AVG`, `GROUP BY`, `HAVING`, monthly revenue | Easy |
+| `queries/04_subqueries.sql` | Scalar, `IN`, `EXISTS`, correlated, nth-highest salary | Medium |
+| `queries/05_ctes.sql` | `WITH`, top-N customers, revenue share % | Medium |
+| `queries/06_window_functions.sql` | `ROW_NUMBER`, `RANK`, `DENSE_RANK`, `LAG`/`LEAD`, running totals | Hard |
+| `queries/07_dates_case_dedup_interview.sql` | Date functions, `CASE` bands, deduplication, latest-per-group | Hard |
+| `queries/08_order_dates.sql` | Calendar months, elapsed days, rolling dates, weekdays, cumulative orders | Medium |
+
 ## How to run
 
 ```bash
