@@ -25,7 +25,8 @@ queries/
   06_window_functions.sql           ROW_NUMBER, RANK, DENSE_RANK, LAG/LEAD, running totals
   07_dates_case_dedup_interview.sql date functions, CASE bands, deduplication, latest-per-group
   08_order_dates.sql                Calendar months, elapsed days, rolling dates, weekdays, cumulative orders
-run_queries.py      Stdlib-only runner: builds the DB and verifies all 43 queries
+  09_string_functions.sql           Concatenation, UPPER/LOWER, SUBSTR/INSTR, LENGTH, REPLACE
+run_queries.py      Stdlib-only runner: builds the DB and verifies all 48 queries
 ```
 
 Each query has the question as a comment, the SQL, and a one-line explanation
